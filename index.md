@@ -15,13 +15,6 @@ title: Joshua McKenna's CV
  | <a href="https://jmckennaphoto.com">Photography</a>
 </div>
 
-<<<<<<< HEAD
-- Citizenship: United States
-- Special Hiring Authority: None
-- Federal Experience: None
-=======
->>>>>>> main
-
 ## Summary
 
 Experienced business owner with a demonstrated history in individual and family services. Skilled in SEO, Media Production, Social Media, Editing, and Public Speaking. Strong technical arts and design professional with an M.S. in Biomedical Sciences from Texas A&M University College of Veterinary Medicine & Biomedical Sciences.
