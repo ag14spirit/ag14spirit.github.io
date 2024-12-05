@@ -9,10 +9,6 @@ title: Joshua McKenna's CV
 
 ## Personal Information
 
-Citizenship: United States
-Special Hiring Authority: None
-Federal Experience: None
-
 <div id="webaddress">
 <a href="mailto:josh@mckennafam.com">josh@mckennafam.com</a>
  | <a href="https://www.linkedin.com/in/joshuammckenna/">LinkedIn</a>
@@ -28,26 +24,26 @@ Experienced business owner with a demonstrated history in individual and family 
 ### Grace Bible Church
 
 `March 2023 - present`
-**Executive Manager, Technical Operations** for [Grace Bible Church](https://www.grace-bible.org/) of College Station, Texas
+**Executive Manager, Technical Operations** for [Grace Bible Church](https://www.grace-bible.org/)
 
 `May 2020 - April 2023`
-**Executive Manager, Production** for [Grace Bible Church](https://www.grace-bible.org/) of College Station, Texas
+**Executive Manager, Production** for [Grace Bible Church](https://www.grace-bible.org/)
 
 `Sept 2017 - May 2020`
-**Manager, Visual Media** for [Grace Bible Church](https://www.grace-bible.org/) of College Station, Texas
+**Manager, Visual Media** for [Grace Bible Church](https://www.grace-bible.org/)
 
 `May 2017 - Sept 2017`
-**Specialist, Video Production** for [Grace Bible Church](https://www.grace-bible.org/) of College Station, Texas
+**Specialist, Video Production** for [Grace Bible Church](https://www.grace-bible.org/)
 
 ### J. McKenna Photography
 
 `Jan 2009 - present`
-**Owner, Head Photographer** for [J. McKenna Photography](https://jmckennaphoto.com/) of College Station, Texas
+**Owner, Head Photographer** for [J. McKenna Photography](https://jmckennaphoto.com/)
 
 ### Texas A&M University
 
 `June 2016 - Aug 2017`
-**Graduate Research Assistant** for [Texas A&M University College of Veterinary Medicine](https://vetmed.tamu.edu/) in College Station, Texas
+**Graduate Research Assistant** for [Texas A&M University](https://vetmed.tamu.edu/)
 
 ### Specialty Healthcare & Wellness
 
@@ -68,37 +64,37 @@ Experienced business owner with a demonstrated history in individual and family 
 **Head Coach** for [Tiger Swim Club](https://tiger.swimtopia.com/)
 
 `Nov 2015 - May 2017`
-**Team Leader** for Aggie Research Leader Program in College Station, Texas
+**Team Leader** for Aggie Research Leader Program
 
 `Aug 2016 - Aug 2019`
-**Board Member** for [Vision Inspired Foundation](https://visioninspired.org/) in Houston, Texas
+**Board Member** for [Vision Inspired Foundation](https://visioninspired.org/)
 
 `Oct 2013 - Aug 2016`
-**Photographer** for [Breakaway Student Ministries](https://breakaway.org/) in College Station, Texas
+**Photographer** for [Breakaway Student Ministries](https://breakaway.org/)
 
 `Nov 2014 - Sept 2015`
-**Media/IT Consultant** for [Impact Retreat](https://impactretreat.com/) in College Station, Texas
+**Media/IT Consultant** for [Impact Retreat](https://impactretreat.com/)
 
 `May 2013 - May 2014`
-**Secretary** for [Eta Sigma Gamma](https://etasigmagamma.org/) in College Station, Texas
+**Secretary** for [Eta Sigma Gamma](https://etasigmagamma.org/)
 
 `May 2012 - May 2014`
-**Office** for [A&M Photography Club](https://etasigmagamma.org/) in College Station, Texas
+**Office** for [A&M Photography Club](https://etasigmagamma.org/)
 
 ## Publications
 
-`April 2019` Andrea E. Hanson, Nikolas W. Garcia, Joshua M. McKenna, Mercedes Perusquia, and John N. Stallone. Hypogonadal Hypertension In Male Sprague-Dawley Rats Is Reversed by Testosterone Replacement Therapy, Which Suppresses Renin-Angiotensin System Expression. FASEB J 32:558.1, 2019. [ABSTRACT](https://www.fasebj.org/doi/abs/10.1096/fasebj.2019.33.1_supplement.577.5)
+`April 2019` Andrea E. Hanson, Nikolas W. Garcia, Joshua M. McKenna, Mercedes Perusquia, and John N. Stallone. _Hypogonadal Hypertension In Male Sprague-Dawley Rats Is Reversed by Testosterone Replacement Therapy, Which Suppresses Renin-Angiotensin System Expression._ FASEB J 32:558.1, 2019. [ABSTRACT](https://www.fasebj.org/doi/abs/10.1096/fasebj.2019.33.1_supplement.577.5)
 
-`April 2018` Andrea E. Hanson, Joshua M. McKenna, Nikolas W. Garcia, Mercedes Perusquia, and John N. Stallone. Preeclampsia alters the role of nitric oxide in androgen metabolite-induced vasorelaxation of rat uterine artery. FASEB J 32:584.8, 2018. [ABSTRACT](https://www.fasebj.org/doi/10.1096/fasebj.2018.32.1_supplement.584.8)
+`April 2018` Andrea E. Hanson, Joshua M. McKenna, Nikolas W. Garcia, Mercedes Perusquia, and John N. Stallone. _Preeclampsia alters the role of nitric oxide in androgen metabolite-induced vasorelaxation of rat uterine artery._ FASEB J 32:584.8, 2018. [ABSTRACT](https://www.fasebj.org/doi/10.1096/fasebj.2018.32.1_supplement.584.8)
 
-`April 2018` Andrea E. Hanson, Nikolas W. Garcia, Joshua M. McKenna, Mercedes Perusquia, and John N. Stallone. Hypotestosteronemia-Induced Hypertension in Male Sprague-Dawley Rats is Reversed by Testosterone Replacement Therapy, Which is a Non-Genomic, Estrogen-Independent Effect. FASEB J 32:584.9, 2018. [ABSTRACT](https://www.fasebj.org/doi/10.1096/fasebj.2018.32.1_supplement.584.9)
+`April 2018` Andrea E. Hanson, Nikolas W. Garcia, Joshua M. McKenna, Mercedes Perusquia, and John N. Stallone. _Hypotestosteronemia-Induced Hypertension in Male Sprague-Dawley Rats is Reversed by Testosterone Replacement Therapy, Which is a Non-Genomic, Estrogen-Independent Effect._ FASEB J 32:584.9, 2018. [ABSTRACT](https://www.fasebj.org/doi/10.1096/fasebj.2018.32.1_supplement.584.9)
 
-`April 2017` Andrea E. Hanson, Joshua M. McKenna, Mercedes Perusquia, and John N. Stallone. Hypotestosteronemia-induced hypertension in male Sprague-Dawley rats is renin-angiotensin system-dependent. FASEB J 31:1028.5, 2017. [ABSTRACT](https://www.fasebj.org/doi/10.1096/fasebj.31.1_supplement.1028.5)
+`April 2017` Andrea E. Hanson, Joshua M. McKenna, Mercedes Perusquia, and John N. Stallone. _Hypotestosteronemia-induced hypertension in male Sprague-Dawley rats is renin-angiotensin system-dependent._ FASEB J 31:1028.5, 2017. [ABSTRACT](https://www.fasebj.org/doi/10.1096/fasebj.31.1_supplement.1028.5)
 
 ## Education
 
 `December 2016`
-**MS Biomedical Science**, Texas A&M University College of Veterinary Medicine, GPA: 3.6
+**MS Biomedical Science**, Texas A&M University, GPA: 3.6
 
 - Certified by Aggie Research Leaders Program
 - Trained in Basic Rat Handling and Techniques by TAMU CMP
@@ -121,10 +117,10 @@ Experienced business owner with a demonstrated history in individual and family 
 `2014` National Pacemaker Award, Aggieland Yearbook
 `2013` Katy/West Houston Aggie Moms Scholarship
 `2013` Gamman of the Year, Eta Sigma Gamma
-`2012` 1st place - Sport Feature Photo, Texas Intercollegiate Press Association
-`2012` 1st place - Front Page Design, Texas Intercollegiate Press Association
-`2012` 3rd place - Sport Action Photo, Texas Intercollegiate Press Association
-`2007` Eagle Scout, Boy Scouts of America
+`2012` 1st place - Sport Feature Photo, [Texas Intercollegiate Press Association](https://texasipa.org/)
+`2012` 1st place - Front Page Design, [Texas Intercollegiate Press Association](https://texasipa.org/)
+`2012` 3rd place - Sport Action Photo, [Texas Intercollegiate Press Association](https://texasipa.org/)
+`2007` Eagle Scout, [Boy Scouts of America](https://www.scouting.org/)
 
 ## Professional Associations
 
@@ -208,17 +204,17 @@ Occupational Health and Safety (OSHA) training in Bloodborne Pathogens. All trai
 National Youth Leadership Training specializing in Team Management. All training was completed at Boy Scouts of America 2008 through 2009 (80 hrs).
 
 - Certified in Basic Rat Handling and Techniques by TAMU CMP
-- Certified in BLS First-Aid CPR/AED (exp. Dec 2016) by AHA
-- Certified in Responsible Conduct of Research for Human Subjects by CITI
+- Certified in **BLS First-Aid CPR/AED** (exp. Dec 2016) by AHA
+- Certified in **Responsible Conduct of Research** for Human Subjects by CITI
 - Trained in Family Health History and Genomics by TAMU CEHD
-- Trained in Blood-borne Pathogens Safety (exp. March 2015)
+- Trained in **Blood-borne Pathogens Safety** (exp. March 2015)
 - Attended National Youth Leadership Training by BSA
 
 ### Languages
 
-- English: Native Speaker
-- Spanish: Limited Working Proficiency
+- **English**: Native Speaker
+- **Spanish**: Limited Working Proficiency
 
 ## Footer
 
-Last updated: Dec 2024
+Last updated: **Dec 2024**
