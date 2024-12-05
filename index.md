@@ -9,15 +9,15 @@ title: Joshua McKenna's CV
 
 ## Personal Information
 
-Citizenship: United States
-Special Hiring Authority: None
-Federal Experience: None
-
 <div id="webaddress">
 <a href="mailto:josh@mckennafam.com">josh@mckennafam.com</a>
  | <a href="https://www.linkedin.com/in/joshuammckenna/">LinkedIn</a>
  | <a href="https://jmckennaphoto.com">Photography</a>
 </div>
+
+- Citizenship: United States
+- Special Hiring Authority: None
+- Federal Experience: None
 
 ## Summary
 
@@ -28,26 +28,26 @@ Experienced business owner with a demonstrated history in individual and family 
 ### Grace Bible Church
 
 `March 2023 - present`
-**Executive Manager, Technical Operations** for [Grace Bible Church](https://www.grace-bible.org/) of College Station, Texas
+**Executive Manager, Technical Operations** for [Grace Bible Church](https://www.grace-bible.org/)
 
 `May 2020 - April 2023`
-**Executive Manager, Production** for [Grace Bible Church](https://www.grace-bible.org/) of College Station, Texas
+**Executive Manager, Production** for [Grace Bible Church](https://www.grace-bible.org/)
 
 `Sept 2017 - May 2020`
-**Manager, Visual Media** for [Grace Bible Church](https://www.grace-bible.org/) of College Station, Texas
+**Manager, Visual Media** for [Grace Bible Church](https://www.grace-bible.org/)
 
 `May 2017 - Sept 2017`
-**Specialist, Video Production** for [Grace Bible Church](https://www.grace-bible.org/) of College Station, Texas
+**Specialist, Video Production** for [Grace Bible Church](https://www.grace-bible.org/)
 
 ### J. McKenna Photography
 
 `Jan 2009 - present`
-**Owner, Head Photographer** for [J. McKenna Photography](https://jmckennaphoto.com/) of College Station, Texas
+**Owner, Head Photographer** for [J. McKenna Photography](https://jmckennaphoto.com/)
 
 ### Texas A&M University
 
 `June 2016 - Aug 2017`
-**Graduate Research Assistant** for [Texas A&M University College of Veterinary Medicine](https://vetmed.tamu.edu/) in College Station, Texas
+**Graduate Research Assistant** for [Texas A&M University](https://vetmed.tamu.edu/)
 
 ### Specialty Healthcare & Wellness
 
@@ -68,22 +68,22 @@ Experienced business owner with a demonstrated history in individual and family 
 **Head Coach** for [Tiger Swim Club](https://tiger.swimtopia.com/)
 
 `Nov 2015 - May 2017`
-**Team Leader** for Aggie Research Leader Program in College Station, Texas
+**Team Leader** for Aggie Research Leader Program
 
 `Aug 2016 - Aug 2019`
-**Board Member** for [Vision Inspired Foundation](https://visioninspired.org/) in Houston, Texas
+**Board Member** for [Vision Inspired Foundation](https://visioninspired.org/)
 
 `Oct 2013 - Aug 2016`
-**Photographer** for [Breakaway Student Ministries](https://breakaway.org/) in College Station, Texas
+**Photographer** for [Breakaway Student Ministries](https://breakaway.org/)
 
 `Nov 2014 - Sept 2015`
-**Media/IT Consultant** for [Impact Retreat](https://impactretreat.com/) in College Station, Texas
+**Media/IT Consultant** for [Impact Retreat](https://impactretreat.com/)
 
 `May 2013 - May 2014`
-**Secretary** for [Eta Sigma Gamma](https://etasigmagamma.org/) in College Station, Texas
+**Secretary** for [Eta Sigma Gamma](https://etasigmagamma.org/)
 
 `May 2012 - May 2014`
-**Office** for [A&M Photography Club](https://etasigmagamma.org/) in College Station, Texas
+**Office** for [A&M Photography Club](https://etasigmagamma.org/)
 
 ## Publications
 
@@ -98,7 +98,7 @@ Experienced business owner with a demonstrated history in individual and family 
 ## Education
 
 `December 2016`
-**MS Biomedical Science**, Texas A&M University College of Veterinary Medicine, GPA: 3.6
+**MS Biomedical Science**, Texas A&M University, GPA: 3.6
 
 - Certified by Aggie Research Leaders Program
 - Trained in Basic Rat Handling and Techniques by TAMU CMP
@@ -121,10 +121,10 @@ Experienced business owner with a demonstrated history in individual and family 
 `2014` National Pacemaker Award, Aggieland Yearbook
 `2013` Katy/West Houston Aggie Moms Scholarship
 `2013` Gamman of the Year, Eta Sigma Gamma
-`2012` 1st place - Sport Feature Photo, Texas Intercollegiate Press Association
-`2012` 1st place - Front Page Design, Texas Intercollegiate Press Association
-`2012` 3rd place - Sport Action Photo, Texas Intercollegiate Press Association
-`2007` Eagle Scout, Boy Scouts of America
+`2012` 1st place - Sport Feature Photo, [Texas Intercollegiate Press Association](https://texasipa.org/)
+`2012` 1st place - Front Page Design, [Texas Intercollegiate Press Association](https://texasipa.org/)
+`2012` 3rd place - Sport Action Photo, [Texas Intercollegiate Press Association](https://texasipa.org/)
+`2007` Eagle Scout, [Boy Scouts of America](https://www.scouting.org/)
 
 ## Professional Associations
 
