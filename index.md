@@ -5,7 +5,7 @@ title: Joshua McKenna's CV
 
 # Joshua McKenna
 
-**Executive Manager, Technical Operations** at [Grace Bible Church](https://www.grace-bible.org/)
+**Project Manager** at [MediaMerge](https://www.mediamerge.com/)
 
 <div id="webaddress">
 <a href="https://www.linkedin.com/in/joshuammckenna/">LinkedIn</a>
@@ -15,7 +15,7 @@ title: Joshua McKenna's CV
 
 ## Summary
 
-Experienced business owner with a demonstrated history in individual and family services. Skilled in SEO, Media Production, Social Media, Editing, and Public Speaking. Strong technical arts and design professional with an M.S. in Biomedical Sciences from Texas A&M University College of Veterinary Medicine & Biomedical Sciences.
+Operations team lead and technical project manager with a Master of Science in Biomedical Sciences and more than a decade of related internship, volunteer, and work experience. Leveraging my expertise and experience to effectively cultivate learning organizations and systematically improve outcomes. Diligent worker interested in constant growth and hoping to take on more responsibility as quickly as possible.
 
 ## Employment History
 
@@ -133,85 +133,62 @@ Experienced business owner with a demonstrated history in individual and family 
 - Alumnus of A&M Photography Club at Texas A&M University
 - Former member of **Boy Scouts of America** (BSA) in Sam Houston Area Council
 
-## Skills Summary
-
-Focused and highly motivated biomedical sciences graduate with experience in androgen research, rodent animal handling, course instruction, and research team leadership. Utilizing my background in community health education, fetal and embryo physiology, digital communication and storytelling, medical education, and ex vivo tissues research to develop comprehensive programs based on the employment needs and mission of the agency. I'm an innovative and energetic team player, relationship builder, and highly effective communicator.
+## COMPUTER SOFTWARE
 
 - Windows and Macintosh OS
 - Microsoft Office: Word, Excel, PowerPoint
 - Apple iWorks: Pages, Numbers, Keynote
 - Google Drive: Docs, Sheets, Slides
 - Word processing at 70 wpm keyboarding
-- AdvancedMD by ADP
+- ADP AdvancedMD
 - Intuit QuickBooks
 - Blackboard Course Management System (CMS)
-- MacLab (PowerLab)
+- MacLab
 - Adobe CC: Photoshop, Lightroom, InDesign, Premiere Pro, After Effects
 - Web design: HTML, CSS, JavaScript front-end web development
 - Google Analytics, Webmaster Console, Developer Tools, SEO
-- ProPresenter 6
-- Blackmagic Design ATEM 4K Live Production Switcher
 - Squarespace Content Management System (CMS)
 - Skype, Dropbox, Podio, Slack
-- Experienced in capturing medical histories
-- Experienced in medical procedure and exam assistance
-- Medical terminology and abbreviations
-- HMO referral protocols
-- Patient intake, triage
-- Analog and digital blood pressure assessment
-- Dipstick urinalysis
-- Spirometry, ECG
-- SQ, IM, IP injection
-- Inventory management
-- Workspace maintenance
-- Environmental health
-- Lab quality systems and research QA
-- Aseptic / sterile inoculation
-- Autoclave steam sterilization
-- Bright field light microscopy
-- Micro pipette serial dilution
-- Tail cuff plethysmography
-- Krebs-Henseleit ex vivo tissue mounting
-- Gel electrophoresis and Western blot
-- Data analysis
-- English (native)
-- Spanish (beginner)
-- Technical / scientific writing
-- Journalism, AP Style, writing / editing
-- RGB / CMYK desktop publishing with soft-proofing
-- Nikon / Canon DSLR cameras
-- Video editing
-- Storytelling / storyboarding
-- HDSLR video production
-- Team workflows
-- Public speaking
-- Journalism
+- Proxmox Virtualization Environment (PVE) 7.0+
 
-### Additional Training
+## Additional Training
 
 Animal Research training specializing in Rat Handling and Techniques. All training was completed at Texas A&M Comparative Medicine Program 2016 through 2016 (8 hrs).
 
+- Certified in Basic Rat Handling and Techniques by TAMU CMP
+
 Basic Life Support (BLS) training specializing in First-Aid CPR/AED. All training was completed through the American Heart Association (AHA) 2014 through 2016 (4 hrs).
+
+- Certified in BLS First-Aid CPR/AED (exp. Dec 2016) by AHA
 
 Responsible Conduct of Research training specializing in Human Subjects. All training was completed at Collaborative Institutional Training Initiative 2013 through 2016 (20 hrs).
 
+- Certified in Responsible Conduct of Research for Human Subjects by CITI
+
 Family Health History and Genomics training specializing in Health Education Counseling. All training was completed at Texas A&M College of Education and Human Development 2013 through 2015 (25 hrs).
+
+- Trained in Family Health History and Genomics by TAMU CEHD
 
 Occupational Health and Safety (OSHA) training in Bloodborne Pathogens. All training was completed at Texas A&M Research Compliance and Biosafety 2013 through 2015 (4 hrs).
 
+- Trained in Blood-borne Pathogens Safety (exp. March 2015)
+
 National Youth Leadership Training specializing in Team Management. All training was completed at Boy Scouts of America 2008 through 2009 (80 hrs).
 
-- Certified in Basic Rat Handling and Techniques by TAMU CMP
-- Certified in **BLS First-Aid CPR/AED** (exp. Dec 2016) by AHA
-- Certified in **Responsible Conduct of Research** for Human Subjects by CITI
-- Trained in Family Health History and Genomics by TAMU CEHD
-- Trained in **Blood-borne Pathogens Safety** (exp. March 2015)
 - Attended National Youth Leadership Training by BSA
 
 ### Languages
 
 - **English**: Native Speaker
 - **Spanish**: Limited Working Proficiency
+
+### INTERESTS
+
+- Curriculum design
+- Project management
+- Coaching & goal-setting
+- Fetal physiology
+- Digital photography
 
 ## Footer
 
