@@ -149,31 +149,19 @@ Operations team lead and technical project manager with a Master of Science in B
 - Google Analytics, Webmaster Console, Developer Tools, SEO
 - Squarespace Content Management System (CMS)
 - Skype, Dropbox, Podio, Slack
-- Proxmox Virtualization Environment (PVE) 7.0+
+- Proxmox Virtualization Environment (PVE)
 
 ## Additional Training
 
-Animal Research training specializing in Rat Handling and Techniques. All training was completed at Texas A&M Comparative Medicine Program 2016 through 2016 (8 hrs).
-
 - Certified in Basic Rat Handling and Techniques by TAMU CMP
-
-Basic Life Support (BLS) training specializing in First-Aid CPR/AED. All training was completed through the American Heart Association (AHA) 2014 through 2016 (4 hrs).
 
 - Certified in BLS First-Aid CPR/AED (exp. Dec 2016) by AHA
 
-Responsible Conduct of Research training specializing in Human Subjects. All training was completed at Collaborative Institutional Training Initiative 2013 through 2016 (20 hrs).
-
 - Certified in Responsible Conduct of Research for Human Subjects by CITI
-
-Family Health History and Genomics training specializing in Health Education Counseling. All training was completed at Texas A&M College of Education and Human Development 2013 through 2015 (25 hrs).
 
 - Trained in Family Health History and Genomics by TAMU CEHD
 
-Occupational Health and Safety (OSHA) training in Bloodborne Pathogens. All training was completed at Texas A&M Research Compliance and Biosafety 2013 through 2015 (4 hrs).
-
 - Trained in Blood-borne Pathogens Safety (exp. March 2015)
-
-National Youth Leadership Training specializing in Team Management. All training was completed at Boy Scouts of America 2008 through 2009 (80 hrs).
 
 - Attended National Youth Leadership Training by BSA
 
@@ -192,4 +180,4 @@ National Youth Leadership Training specializing in Team Management. All training
 
 ## Footer
 
-Last updated: **Dec 2024**
+Last updated: **April 2025**
