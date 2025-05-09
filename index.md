@@ -26,6 +26,11 @@ Operations team lead and technical project manager with a Master of Science in B
 
 ### Grace Bible Church
 
+Operations Pastor
+Creative Director
+Communications Director
+700 Anderson St, College Station, TX 77840
+
 `March 2023 - May 2025`
 **Executive Manager, Technical Operations** for [Grace Bible Church](https://www.grace-bible.org/)
 
@@ -38,51 +43,49 @@ Operations team lead and technical project manager with a Master of Science in B
 `May 2017 - Sept 2017`
 **Specialist, Video Production** for [Grace Bible Church](https://www.grace-bible.org/)
 
-### J. McKenna Photography
-
-`Jan 2009 - present`
-**Owner, Head Photographer** for [J. McKenna Photography](https://jmckennaphoto.com/)
-
 ### Texas A&M University
 
 `June 2016 - Aug 2017`
 **Graduate Research Assistant** for [Texas A&M University](https://vetmed.tamu.edu/)
 
+### J. McKenna Photography
+
+`Jan 2016 - 2022`
+**Owner** for [J. McKenna Photography](https://jmckennaphoto.com/)
+
 ### Specialty Healthcare & Wellness
 
 `Dec 2014 - May 2015`
 
-## Previous & Volunteer Roles
+### Accomplishments
+
+`2014` National Pacemaker Award, Aggieland Yearbook
+`2013` Katy/West Houston Aggie Moms Scholarship
+`2013` Gamman of the Year, Eta Sigma Gamma
+`2012` 1st place - Sport Feature Photo, [Texas Intercollegiate Press Association](https://texasipa.org/)
+`2012` 1st place - Front Page Design, [Texas Intercollegiate Press Association](https://texasipa.org/)
+`2012` 3rd place - Sport Action Photo, [Texas Intercollegiate Press Association](https://texasipa.org/)
+`2007` Eagle Scout, [Boy Scouts of America](https://www.scouting.org/)
+
+## Volunteer Work
+
+`Aug 2016 - Aug 2018`
+**Board Member** for [Vision Inspired Foundation](https://visioninspired.org/)
+
+`Nov 2015 - July 2016`
+**Team Leader** for [Aggie Research Leader Program]()
 
 `May 2014 - Aug 2014`
-**Community Engagement Intern** for [Impact Retreats](https://impactretreat.com/)
+**Community Engagement Intern** for [Scott & White Marrow Donor Program](https://www.nmdp.org/)
 
 `Oct 2013 - Sept 2014`
 **Creative Director** for [Impact Retreats](https://impactretreat.com/)
 
-`Sept 2010 - July 2014`
+`Sept 2010 - August 2014`
 **Photographer** for [The Battalion Student Media](https://thebatt.com/)
 
 `May 2011 - Jul 2012`
 **Head Coach** for [Tiger Swim Club](https://tiger.swimtopia.com/)
-
-`Nov 2015 - May 2017`
-**Team Leader** for Aggie Research Leader Program
-
-`Aug 2016 - Aug 2019`
-**Board Member** for [Vision Inspired Foundation](https://visioninspired.org/)
-
-`Oct 2013 - Aug 2016`
-**Photographer** for [Breakaway Student Ministries](https://breakaway.org/)
-
-`Nov 2014 - Sept 2015`
-**Media/IT Consultant** for [Impact Retreat](https://impactretreat.com/)
-
-`May 2013 - May 2014`
-**Secretary** for [Eta Sigma Gamma](https://etasigmagamma.org/)
-
-`May 2012 - May 2014`
-**Office** for [A&M Photography Club](https://etasigmagamma.org/)
 
 ## Publications
 
@@ -114,16 +117,6 @@ Operations team lead and technical project manager with a Master of Science in B
 `2013 - 2015` CPR/AED for the Healthcare Provider
 `2013 - 2016` Advanced First Aid, CPR, and AED
 `2016` Duolingo Spanish Fluency: Advanced
-
-### Awards
-
-`2014` National Pacemaker Award, Aggieland Yearbook
-`2013` Katy/West Houston Aggie Moms Scholarship
-`2013` Gamman of the Year, Eta Sigma Gamma
-`2012` 1st place - Sport Feature Photo, [Texas Intercollegiate Press Association](https://texasipa.org/)
-`2012` 1st place - Front Page Design, [Texas Intercollegiate Press Association](https://texasipa.org/)
-`2012` 3rd place - Sport Action Photo, [Texas Intercollegiate Press Association](https://texasipa.org/)
-`2007` Eagle Scout, [Boy Scouts of America](https://www.scouting.org/)
 
 ## Professional Associations
 
