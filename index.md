@@ -37,8 +37,9 @@ I came to this work by way of the camera and the research lab (MS, Biomedical Sc
 - Represent MediaMerge in owner–architect–contractor meetings and work through submittals, RFIs, and site-readiness checks, so the AV install lands in step with construction (not ahead of it).
 - Keep projects financially healthy through disciplined change control and careful review of subcontractor invoices and contractor claims, backed by clear timelines and photo documentation.
 - Lead post-project reviews and turn what we learn into better contract language and processes for the next bid.
-- Wrote eight company-wide playbooks (closeout, risk tracking, change orders, site readiness, commissioning, and more) and helped redesign how engineering, purchasing, and the warehouse hand work off to each other.
-- Built Google Drive automation and AI-assisted Wrike reporting that make project setup and status updates faster, and forecast install capacity so crunches show up on the calendar before they show up in the field.
+- Built Wrike project templates, intake forms, client welcome letters, and automated closeout workflows in my first two months. Since then I've written eight company-wide playbooks (closeout, risk tracking, change orders, site readiness, commissioning, and more) and helped redesign how engineering, purchasing, and the warehouse hand work off to each other.
+- Own weekly client and internal status reports, master scheduling, and capacity planning, and built Google Drive automation and AI-assisted Wrike reporting to make them faster. The goal: crunches show up on the calendar before they show up in the field.
+- Help hire and develop field installers alongside our site superintendent, from job descriptions through individual development plans.
 
 ### Grace Bible Church · College Station, TX
 
