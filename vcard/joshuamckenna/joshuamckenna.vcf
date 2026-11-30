@@ -3,19 +3,21 @@ VERSION:3.0
 N:McKenna;Joshua;;;
 FN:Joshua McKenna
 ORG:MediaMerge
-ADR;TYPE=WORK:Birmingham, Alabama
 TITLE:Project Manager
-TEL;TYPE=CELL:+17137058482
-TEL;TYPE=WORK:
-TEL;TYPE=HOME:
-TEL;TYPE=MSG:+17137058482
-EMAIL;TYPE=WORK:josh@mckennafam.com
-URL;TYPE=Digital Business Card:https://mcfam.cc/vcard/joshuamckenna
-URL;TYPE=Calendar:https://calendar.notion.so/meet/joshmckenna/1h-meet
-URL;TYPE=Behance:https://behance.net/jmckennaphoto
-URL;TYPE=Spotify:https://open.spotify.com/user/1223442712
-URL;TYPE=GitHub:https://github.com/ag14spirit
-URL;TYPE=LinkedIn:https://linkedin.com/in/joshuammckenna
-NOTE:Sinner, saved by grace • @gracebibletx project manager • former @tamuvetmed BIMS researcher #peoplelovestories
-UID:EnBizCard-100752134
+ADR;TYPE=WORK:;;;Birmingham;AL;;United States
+TEL;TYPE=CELL,VOICE,MSG:+17137058482
+EMAIL;TYPE=INTERNET,WORK:josh@mckennafam.com
+URL:https://mcfam.cc/vcard/joshuamckenna/
+item1.URL:https://mcfam.cc/
+item1.X-ABLabel:Résumé
+item2.URL:https://calendar.notion.so/meet/joshmckenna/1h-meet
+item2.X-ABLabel:Book a meeting
+item3.URL:https://www.linkedin.com/in/joshuammckenna/
+item3.X-ABLabel:LinkedIn
+item4.URL:https://github.com/ag14spirit
+item4.X-ABLabel:GitHub
+item5.URL:https://www.behance.net/jmckennaphoto
+item5.X-ABLabel:Behance
+NOTE:Sinner, saved by grace • MediaMerge project manager • formerly of Grace Bible Church & Texas A&M VetMed #peoplelovestories
+UID:mcfam-joshuamckenna
 END:VCARD
