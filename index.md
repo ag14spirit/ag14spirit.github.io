@@ -33,7 +33,7 @@ I came to this work by way of the camera and the research lab (MS, Biomedical Sc
 
 **Project Manager** `May 2025 – present`
 
-- Manage AV, lighting, and acoustics projects for museums, churches, schools, and hospitality venues — usually a dozen at once — from sales handoff and design through installation, commissioning, and closeout.
+- Manage AV, lighting, and acoustics projects for museums, churches, businesses, and hospitality venues — usually a dozen at once — from sales handoff and design through installation, commissioning, and closeout.
 - Represent MediaMerge in owner–architect–contractor meetings and work through submittals, RFIs, and site-readiness checks, so the AV install lands in step with construction (not ahead of it).
 - Keep projects financially healthy through disciplined change control and careful review of subcontractor invoices and contractor claims, backed by clear timelines and photo documentation.
 - Lead post-project reviews and turn what we learn into better contract language and processes for the next bid.
