@@ -1,7 +1,7 @@
 ---
 layout: cv
 title: Joshua McKenna
-description: Project Manager at MediaMerge. Eight years leading AV, facilities, and media operations; MS in Biomedical Sciences.
+description: Project Manager at MediaMerge and AVIXA CTS. Eight years leading AV, facilities, and media operations; MS in Biomedical Sciences.
 updated: November 2026
 ---
 
@@ -23,13 +23,20 @@ updated: November 2026
 
 ## Summary
 
-Technical project manager with eight years leading audio, video, lighting, facilities, and media operations for a multi-site organization of 100+ staff, now delivering AV integration projects at MediaMerge. I pair a scientist's training (MS, Biomedical Sciences) with hands-on production experience: plan clearly, communicate early, build teams that learn, and deliver on time and under budget.
+Technical project manager with eight years leading audio, video, lighting, facilities, and media operations for a multi-site organization of 100+ staff, now running a portfolio of AV integration projects at MediaMerge as an AVIXA Certified Technology Specialist. I pair a scientist's training (MS, Biomedical Sciences) with hands-on production experience: plan clearly, communicate early, build teams that learn, and deliver on time and under budget.
 
 ## Experience
 
 ### MediaMerge · Birmingham, AL
 
 **Project Manager** `May 2025 – present`
+
+- Run a portfolio of AV, lighting, and acoustics projects for museums, churches, schools, and hospitality clients — 38 projects in the first nine months of 2026, a median of 12 at once — from sales handoff and design through installation, commissioning, and closeout.
+- Represent MediaMerge in owner–architect–contractor meetings; coordinate submittals, RFIs, and site-readiness holds so AV work lands in sequence with construction.
+- Protect margins through change control and cost review: processed 20+ formal change orders over summer 2026, rebutted a ~$10K contractor backcharge with photo and timeline evidence, and cut a subcontractor invoice 20% by removing unearned billing.
+- Led a post-mortem on a major museum exhibit that quantified an 11.7% budget expansion and 3.6× growth in creative scope, and turned the findings into three contract requirements for future bids.
+- Authored eight company-wide playbooks (closeout, RAID, change orders, site readiness, commissioning, and more) and a construction-coordination contract exhibit; led the cross-department redesign of the design-to-ERP-to-delivery workflow.
+- Flagged an install-capacity crunch (55 weeks of booked labor in 28 calendar weeks) ahead of the summer peak, and built Drive automation and AI-assisted Wrike reporting to cut project setup and status-reporting time.
 
 ### Grace Bible Church · College Station, TX
 
@@ -100,6 +107,10 @@ Technical project manager with eight years leading audio, video, lighting, facil
 - **MS, Biomedical Sciences**, Texas A&M University `2016`
 - **BS, Community Health Education**, Texas A&M University `2014`
 
+## Certifications
+
+- **Certified Technology Specialist (CTS)**, AVIXA `2026`
+
 <details class="cv-more" markdown="1">
 <summary>Publications</summary>
 
@@ -114,7 +125,7 @@ Technical project manager with eight years leading audio, video, lighting, facil
 
 - **Project & operations:** project planning and budgeting, vendor and procurement management, change management, root-cause analysis, team training and coaching
 - **AV & production:** audio, video, and lighting systems; live production; studio design; video and photo production
-- **Tools:** Microsoft 365, Google Workspace, Notion, Planning Center, ProPresenter, Adobe Creative Cloud, Proxmox VE, HTML/CSS
+- **Tools:** Wrike, Procore, Odoo, PandaDoc, Microsoft 365, Google Workspace, Notion, Planning Center, ProPresenter, Adobe Creative Cloud, Proxmox VE, HTML/CSS
 - **Languages:** English (native), Spanish (limited working proficiency)
 
 ## References
