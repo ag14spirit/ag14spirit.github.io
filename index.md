@@ -38,7 +38,7 @@ I came to this work by way of the camera and the research lab (MS, Biomedical Sc
 - Keep projects financially healthy through disciplined change control and careful review of subcontractor invoices and contractor claims, backed by clear timelines and photo documentation.
 - Lead post-project reviews and turn what we learn into better contract language and processes for the next bid.
 - Built Wrike project templates, intake forms, client welcome letters, and automated closeout workflows in my first two months. Since then I've written eight company-wide playbooks (closeout, risk tracking, change orders, site readiness, commissioning, and more) and helped redesign how engineering, purchasing, and the warehouse hand work off to each other.
-- Own weekly client and internal status reports, master scheduling, and capacity planning, and built Google Drive automation and AI-assisted Wrike reporting to make them faster. The goal: crunches show up on the calendar before they show up in the field.
+- Launched MediaMerge's weekly client and internal status reports in my first six months, and own master scheduling and capacity planning. Since then I've built Google Drive automation and AI-assisted Wrike reporting to make all of it faster. The goal: crunches show up on the calendar before they show up in the field.
 - Help hire and develop field installers alongside our site superintendent, from job descriptions through individual development plans.
 
 ### Grace Bible Church · College Station, TX
