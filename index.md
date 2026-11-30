@@ -45,7 +45,11 @@ I came to this work by way of the camera and the research lab (MS, Biomedical Sc
 
 **Executive Manager, Technical Operations** `Mar 2023 – May 2025`
 
+- Ran technology operations for four campuses and 200+ users, overseeing about $260K a year in managed-service contracts for help desk, network and servers, backups, building automation, and printing.
+- Wrote the church's 2025–26 technology strategic plan: assessed 15 IT services and programs, then sorted each into what to continue, improve, start, or stop.
 - Led the Anderson campus auditorium renovation: restored architectural house lighting, upgraded the loudspeaker system and acoustics, and replaced end-of-life projectors.
+- Set up self-hosted uptime monitoring and rebuilt Google Drive permissions around groups, so outages surface sooner and access is easier to audit.
+- Handled incident response and root-cause fixes with a small tech team, plus account provisioning for every staff member, fellow, and partner.
 - Built *Grace One Stop*, a wiki-style staff handbook that helps a 100+ person, multi-site team understand how they work together.
 
 **Executive Manager, Production** `May 2020 – Apr 2023`
