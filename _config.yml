@@ -1,2 +1,5 @@
 markdown: kramdown
-style: davewhipp
+exclude:
+  - README.md
+  - LICENSE
+  - .vscode

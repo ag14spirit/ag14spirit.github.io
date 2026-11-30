@@ -1,176 +1,122 @@
 ---
 layout: cv
-title: Joshua McKenna's CV
+title: Joshua McKenna
+description: Project Manager at MediaMerge. Eight years leading AV, facilities, and media operations; MS in Biomedical Sciences.
+updated: November 2026
 ---
+
+<header class="cv-header" markdown="1">
 
 # Joshua McKenna
 
-**Project Manager** at [MediaMerge](https://www.mediamerge.com/)
+<p class="cv-role">Project Manager · <a href="https://www.mediamerge.com/">MediaMerge</a> · Birmingham, Alabama</p>
 
-<div id="webaddress">
-<a href="https://www.linkedin.com/in/joshuammckenna/">LinkedIn</a>
- | <a href="mailto:josh@mckennafam.com?subject=Let's%20connect%20re%3A%20your%20CV">Email Me</a>
- | <a href="/vcard/joshuamckenna/">Contact Card</a>
-</div>
+<nav class="cv-links" aria-label="Contact">
+  <a href="mailto:josh@mckennafam.com?subject=Let's%20connect">josh@mckennafam.com</a>
+  <a href="https://www.linkedin.com/in/joshuammckenna/">LinkedIn</a>
+  <a href="/vcard/joshuamckenna/">Contact card</a>
+  <a href="https://calendar.notion.so/meet/joshmckenna/1h-meet">Book time</a>
+  <button type="button" class="print-btn" onclick="window.print()">Save as PDF</button>
+</nav>
+
+</header>
 
 ## Summary
 
-Operations team lead and technical project manager with a Master of Science in Biomedical Sciences and more than a decade of related internship, volunteer, and work experience. Leveraging my expertise and experience to effectively cultivate learning organizations and systematically improve outcomes. Diligent worker interested in constant growth and hoping to take on more responsibility as quickly as possible.
+Technical project manager with eight years leading audio, video, lighting, facilities, and media operations for a multi-site organization of 100+ staff, now delivering AV integration projects at MediaMerge. I pair a scientist's training (MS, Biomedical Sciences) with hands-on production experience: plan clearly, communicate early, build teams that learn, and deliver on time and under budget.
 
-## Employment History
+## Experience
 
-### MediaMerge
+### MediaMerge · Birmingham, AL
 
-`May 2025 - present`
-**Project Manager** for [MediaMerge](https://www.mediamerge.com/)
+**Project Manager** `May 2025 – present`
 
-### Grace Bible Church
+### Grace Bible Church · College Station, TX
 
-Operations Pastor
-Creative Director
-Communications Director
-700 Anderson St, College Station, TX 77840
+**Executive Manager, Technical Operations** `Mar 2023 – May 2025`
 
-`March 2023 - May 2025`
-**Executive Manager, Technical Operations** for [Grace Bible Church](https://www.grace-bible.org/)
+- Led the Anderson campus auditorium renovation: restored architectural house lighting, upgraded the loudspeaker system and acoustics, and replaced end-of-life projectors.
+- Built *Grace One Stop*, a wiki-style staff culture handbook that clarifies how a 100+ person, multi-site team works.
 
-`May 2020 - April 2023`
-**Executive Manager, Production** for [Grace Bible Church](https://www.grace-bible.org/)
+**Executive Manager, Production** `May 2020 – Apr 2023`
 
-`Sept 2017 - May 2020`
-**Manager, Visual Media** for [Grace Bible Church](https://www.grace-bible.org/)
+- Managed complex, interdisciplinary projects to substantial completion on time and under budget.
+- Directed AVL system upgrade planning and installation across all facilities.
+- Designed and installed an adaptable multifunction studio to speed up media production.
+- Built technical budget recommendations from maintenance and failure-analysis projections; prioritized IT and AVL projects by impact with minimal downtime.
+- Ran root-cause analysis on failed projects and operations and recommended process changes.
+- Recruited, trained, and managed production managers, fellows, and volunteers across campuses.
 
-`May 2017 - Sept 2017`
-**Specialist, Video Production** for [Grace Bible Church](https://www.grace-bible.org/)
+**Manager, Visual Media** `Sep 2017 – May 2020`
 
-### Texas A&M University
+- Produced video and photography for weekly live events; directed AVL for special events and conferences.
+- Standardized one brand across photo, video, and design, and built resources so staff could apply it.
+- Co-authored multimedia communication strategies and best practices.
+- Recruited, trained, and coordinated volunteer video and photo teams.
 
-`June 2016 - Aug 2017`
-**Graduate Research Assistant** for [Texas A&M University](https://vetmed.tamu.edu/)
+**Specialist, Video Production** `May 2017 – Sep 2017`
 
-### J. McKenna Photography
+- Installed, maintained, and repaired video systems; researched and purchased AVL and IT equipment within budget.
+- Edited and published weekly sermon video and kept the digital media archive and licensing in order.
 
-`Jan 2016 - 2022`
-**Owner** for [J. McKenna Photography](https://jmckennaphoto.com/)
+### Texas A&M College of Veterinary Medicine · College Station, TX
 
-### Specialty Healthcare & Wellness
+**Graduate Research Assistant** `Jun 2016 – Aug 2017`
 
-`Dec 2014 - May 2015`
+- Supported cardiovascular research in rodent models: *ex vivo* tissue preparation, blood-pressure data collection, and compound formulation. Co-author on four FASEB abstracts.
+- Kept lab equipment calibrated, inventory current, and the lab compliant with safety standards.
 
-### Accomplishments
+### J. McKenna Photography · College Station, TX
 
-`2014` National Pacemaker Award, Aggieland Yearbook
-`2013` Katy/West Houston Aggie Moms Scholarship
-`2013` Gamman of the Year, Eta Sigma Gamma
-`2012` 1st place - Sport Feature Photo, [Texas Intercollegiate Press Association](https://texasipa.org/)
-`2012` 1st place - Front Page Design, [Texas Intercollegiate Press Association](https://texasipa.org/)
-`2012` 3rd place - Sport Action Photo, [Texas Intercollegiate Press Association](https://texasipa.org/)
-`2007` Eagle Scout, [Boy Scouts of America](https://www.scouting.org/)
+**Owner** `Jan 2016 – 2022`
 
-## Volunteer Work
+- Grew earnings 500% year over year across three years and new leads 200% without raising the ad budget.
+- Cut admin time 20% with automated lead tracking; improved profit margin through cost-reduction analysis.
+- Delivered 3,000+ retouched images with consistent 5-star client ratings.
 
-`Aug 2016 - Aug 2018`
-**Board Member** for [Vision Inspired Foundation](https://visioninspired.org/)
+### Specialty Healthcare & Wellness · Bellaire, TX
 
-`Nov 2015 - July 2016`
-**Team Leader** for [Aggie Research Leader Program]()
+**Medical Assistant** `Dec 2014 – May 2015`
 
-`May 2014 - Aug 2014`
-**Community Engagement Intern** for [Scott & White Marrow Donor Program](https://www.nmdp.org/)
+- Expanded daily patient capacity 25% by setting up telemedicine infrastructure.
+- Trained new hires and interns; managed scheduling and records in AdvancedMD.
 
-`Oct 2013 - Sept 2014`
-**Creative Director** for [Impact Retreats](https://impactretreat.com/)
+<details class="cv-more" markdown="1">
+<summary>Earlier experience, volunteering &amp; honors</summary>
 
-`Sept 2010 - August 2014`
-**Photographer** for [The Battalion Student Media](https://thebatt.com/)
+- **Board Member**, [Vision Inspired Foundation](https://visioninspired.org/) `2016 – 2018`
+- **Team Leader**, Aggie Research Leaders Program `2015 – 2016`
+- **Community Engagement Intern**, Scott & White Marrow Donor Program `2014`: recruitment 20% above the regional average
+- **Creative Director**, [Impact Retreats](https://impactretreat.com/) `2013 – 2014`: led 7 creatives serving 1,800+ attendees; helped raise $100K+ in 6 months
+- **Photographer & Editor**, [The Battalion](https://thebatt.com/) `2010 – 2014`
+- **Head Coach**, Tiger Swim Club `2011 – 2012`
 
-`May 2011 - Jul 2012`
-**Head Coach** for [Tiger Swim Club](https://tiger.swimtopia.com/)
+**Honors:** National Pacemaker Award, Aggieland Yearbook (2014) · Texas Intercollegiate Press Association awards for photography and front-page design (2012) · Eagle Scout (2007)
 
-## Publications
-
-`April 2019` Andrea E. Hanson, Nikolas W. Garcia, Joshua M. McKenna, Mercedes Perusquia, and John N. Stallone. _Hypogonadal Hypertension In Male Sprague-Dawley Rats Is Reversed by Testosterone Replacement Therapy, Which Suppresses Renin-Angiotensin System Expression._ FASEB J 32:558.1, 2019. [ABSTRACT](https://www.fasebj.org/doi/abs/10.1096/fasebj.2019.33.1_supplement.577.5)
-
-`April 2018` Andrea E. Hanson, Joshua M. McKenna, Nikolas W. Garcia, Mercedes Perusquia, and John N. Stallone. _Preeclampsia alters the role of nitric oxide in androgen metabolite-induced vasorelaxation of rat uterine artery._ FASEB J 32:584.8, 2018. [ABSTRACT](https://www.fasebj.org/doi/10.1096/fasebj.2018.32.1_supplement.584.8)
-
-`April 2018` Andrea E. Hanson, Nikolas W. Garcia, Joshua M. McKenna, Mercedes Perusquia, and John N. Stallone. _Hypotestosteronemia-Induced Hypertension in Male Sprague-Dawley Rats is Reversed by Testosterone Replacement Therapy, Which is a Non-Genomic, Estrogen-Independent Effect._ FASEB J 32:584.9, 2018. [ABSTRACT](https://www.fasebj.org/doi/10.1096/fasebj.2018.32.1_supplement.584.9)
-
-`April 2017` Andrea E. Hanson, Joshua M. McKenna, Mercedes Perusquia, and John N. Stallone. _Hypotestosteronemia-induced hypertension in male Sprague-Dawley rats is renin-angiotensin system-dependent._ FASEB J 31:1028.5, 2017. [ABSTRACT](https://www.fasebj.org/doi/10.1096/fasebj.31.1_supplement.1028.5)
+</details>
 
 ## Education
 
-`December 2016`
-**MS Biomedical Science**, Texas A&M University, GPA: 3.6
+- **MS, Biomedical Sciences**, Texas A&M University `2016`
+- **BS, Community Health Education**, Texas A&M University `2014`
 
-- Certified by Aggie Research Leaders Program
-- Trained in Basic Rat Handling and Techniques by TAMU CMP
+<details class="cv-more" markdown="1">
+<summary>Publications</summary>
 
-`August 2014`
-**BS Community Health Education**, Texas A&M University, GPA: 3.3
+- Hanson AE, Garcia NW, **McKenna JM**, Perusquia M, Stallone JN. Hypogonadal hypertension in male Sprague-Dawley rats is reversed by testosterone replacement therapy, which suppresses renin-angiotensin system expression. *FASEB J*, 2019. [Abstract](https://www.fasebj.org/doi/abs/10.1096/fasebj.2019.33.1_supplement.577.5)
+- Hanson AE, **McKenna JM**, Garcia NW, Perusquia M, Stallone JN. Preeclampsia alters the role of nitric oxide in androgen metabolite-induced vasorelaxation of rat uterine artery. *FASEB J* 32:584.8, 2018. [Abstract](https://www.fasebj.org/doi/10.1096/fasebj.2018.32.1_supplement.584.8)
+- Hanson AE, Garcia NW, **McKenna JM**, Perusquia M, Stallone JN. Hypotestosteronemia-induced hypertension in male Sprague-Dawley rats is reversed by testosterone replacement therapy, which is a non-genomic, estrogen-independent effect. *FASEB J* 32:584.9, 2018. [Abstract](https://www.fasebj.org/doi/10.1096/fasebj.2018.32.1_supplement.584.9)
+- Hanson AE, **McKenna JM**, Perusquia M, Stallone JN. Hypotestosteronemia-induced hypertension in male Sprague-Dawley rats is renin-angiotensin system-dependent. *FASEB J* 31:1028.5, 2017. [Abstract](https://www.fasebj.org/doi/10.1096/fasebj.31.1_supplement.1028.5)
 
-- Trained in Family Health History and Genomics by TAMU CEHD
-- Trained in Responsible Conduct of Research for Human Subjects by CITI
-- Trained in Blood-borne Pathogens Safety (exp. March 2015)
+</details>
 
-### Certifications
+## Skills
 
-`2013 - 2015` CPR/AED for the Healthcare Provider
-`2013 - 2016` Advanced First Aid, CPR, and AED
-`2016` Duolingo Spanish Fluency: Advanced
+- **Project & operations:** project planning and budgeting, vendor and procurement management, change management, root-cause analysis, team training and coaching
+- **AV & production:** audio, video, and lighting systems; live production; studio design; video and photo production
+- **Tools:** Microsoft 365, Google Workspace, Notion, Planning Center, ProPresenter, Adobe Creative Cloud, Proxmox VE, HTML/CSS
+- **Languages:** English (native), Spanish (limited working proficiency)
 
-## Professional Associations
+## References
 
-- Member of **National Eagle Scout Association** (NESA)
-- Member of Order of the Arrow service honor society (OA)
-- Member of **Eta Sigma Gamma**, Alpha Pi chapter (ESG)
-- Donor for National Marrow Donor Registry (NMDP) through Be The Match
-- Alumnus of Impact Retreats staff
-- Volunteer for **Breakaway Ministries**
-- Alumnus of Aggieland Yearbook at Texas A&M University
-- Alumnus of Battalion Newspaper at Texas A&M University
-- Alumnus of A&M Photography Club at Texas A&M University
-- Former member of **Boy Scouts of America** (BSA) in Sam Houston Area Council
-
-## COMPUTER SOFTWARE
-
-- Windows and Macintosh OS
-- Microsoft Office: Word, Excel, PowerPoint
-- Apple iWorks: Pages, Numbers, Keynote
-- Google Drive: Docs, Sheets, Slides
-- Word processing at 70 wpm keyboarding
-- ADP AdvancedMD
-- Intuit QuickBooks
-- Blackboard Course Management System (CMS)
-- MacLab
-- Adobe CC: Photoshop, Lightroom, InDesign, Premiere Pro, After Effects
-- Web design: HTML, CSS, JavaScript front-end web development
-- Google Analytics, Webmaster Console, Developer Tools, SEO
-- Squarespace Content Management System (CMS)
-- Skype, Dropbox, Podio, Slack
-- Proxmox Virtualization Environment (PVE)
-
-## Additional Training
-
-- Certified in Basic Rat Handling and Techniques by TAMU CMP
-- Certified in BLS First-Aid CPR/AED (exp. Dec 2016) by AHA
-- Certified in Responsible Conduct of Research for Human Subjects by CITI
-- Trained in Family Health History and Genomics by TAMU CEHD
-- Trained in Blood-borne Pathogens Safety (exp. March 2015)
-- Attended National Youth Leadership Training by BSA
-
-### Languages
-
-- **English**: Native Speaker
-- **Spanish**: Limited Working Proficiency
-
-### INTERESTS
-
-- Curriculum design
-- Project management
-- Coaching & goal-setting
-- Fetal physiology
-- Digital photography
-
-## Footer
-
-Last updated: **April 2025**
+Available on request.
