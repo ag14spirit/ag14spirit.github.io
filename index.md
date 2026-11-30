@@ -54,12 +54,13 @@ I came to this work by way of the camera and the research lab (MS, Biomedical Sc
 
 **Executive Manager, Production** `May 2020 – Apr 2023`
 
-- Brought complex, cross-department projects in on time and under budget.
-- Planned and directed audio, video, and lighting upgrades across every campus.
+- Stepped in to lead production when COVID-19 lockdowns hit, and moved weekly worship from pre-produced broadcasts to true livestreams without missing a Sunday. We upskilled volunteers and upgraded infrastructure along the way, all while keeping the weekly service schedule intact.
+- Led a multi-site production team: a staff lead at each campus, each running a crew of 10–30 volunteers for adult, college, and youth services every Sunday.
+- Planned and directed audio, video, and lighting upgrades across every campus, bringing complex, cross-department projects in on time and under budget.
+- Led the team that built a multi-year AV capital plan for four worship venues (about 3,600 seats), ranking 19 proposed upgrades by impact and setting budgets from maintenance and failure data.
 - Designed and built a flexible, multi-use studio that made media production faster and simpler.
-- Built technical budgets from maintenance and failure data, and prioritized IT and AV projects by impact so ministry kept running through upgrades.
+- Produced cross-campus events and Sunday services as needed, from technical setup and staffing through recording for online.
 - Dug into why projects and operations broke down, then recommended the process changes to fix them.
-- Recruited, trained, and managed production managers, fellows, and volunteers across campuses.
 
 **Manager, Visual Media** `Sep 2017 – May 2020`
 
