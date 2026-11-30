@@ -54,12 +54,13 @@ I came to this work by way of the camera and the research lab (MS, Biomedical Sc
 
 **Executive Manager, Production** `May 2020 – Apr 2023`
 
-- Brought complex, cross-department projects in on time and under budget.
-- Planned and directed audio, video, and lighting upgrades across every campus.
+- Planned and directed audio, video, and lighting upgrades across every campus, bringing complex, cross-department projects in on time and under budget.
+- Built a multi-year AV capital plan for four worship venues (about 3,600 seats), sizing up aging systems and ranking 19 proposed upgrades by impact.
+- Set technical budgets from maintenance and failure data, and sequenced IT and AV projects so ministry kept running through upgrades.
 - Designed and built a flexible, multi-use studio that made media production faster and simpler.
-- Built technical budgets from maintenance and failure data, and prioritized IT and AV projects by impact so ministry kept running through upgrades.
-- Dug into why projects and operations broke down, then recommended the process changes to fix them.
+- Produced cross-campus events and Sunday services as needed, from technical setup and staffing through recording for online.
 - Recruited, trained, and managed production managers, fellows, and volunteers across campuses.
+- Dug into why projects and operations broke down, then recommended the process changes to fix them.
 
 **Manager, Visual Media** `Sep 2017 – May 2020`
 
