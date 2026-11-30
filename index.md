@@ -23,7 +23,9 @@ updated: November 2026
 
 ## Summary
 
-Technical project manager with eight years leading audio, video, lighting, facilities, and media operations for a multi-site organization of 100+ staff, now running a portfolio of AV integration projects at MediaMerge as an AVIXA Certified Technology Specialist. I pair a scientist's training (MS, Biomedical Sciences) with hands-on production experience: plan clearly, communicate early, build teams that learn, and deliver on time and under budget.
+I'm a technical project manager who likes turning complicated, many-handed projects into plans people can actually follow. I spent eight years running audio, video, lighting, and media operations for a multi-site church of 100+ staff, and today I manage AV integration projects at MediaMerge as an AVIXA Certified Technology Specialist.
+
+I came to this work by way of the camera and the research lab (MS, Biomedical Sciences), and that mix still shapes how I work: plan clearly, communicate early, and build teams that keep learning. That's the job, at least the way I see it.
 
 ## Experience
 
@@ -31,47 +33,47 @@ Technical project manager with eight years leading audio, video, lighting, facil
 
 **Project Manager** `May 2025 – present`
 
-- Run a portfolio of AV, lighting, and acoustics projects for museums, churches, schools, and hospitality clients — 38 projects in the first nine months of 2026, a median of 12 at once — from sales handoff and design through installation, commissioning, and closeout.
-- Represent MediaMerge in owner–architect–contractor meetings; coordinate submittals, RFIs, and site-readiness holds so AV work lands in sequence with construction.
-- Protect margins through change control and cost review: processed 20+ formal change orders over summer 2026, rebutted a ~$10K contractor backcharge with photo and timeline evidence, and cut a subcontractor invoice 20% by removing unearned billing.
-- Led a post-mortem on a major museum exhibit that quantified an 11.7% budget expansion and 3.6× growth in creative scope, and turned the findings into three contract requirements for future bids.
-- Authored eight company-wide playbooks (closeout, RAID, change orders, site readiness, commissioning, and more) and a construction-coordination contract exhibit; led the cross-department redesign of the design-to-ERP-to-delivery workflow.
-- Flagged an install-capacity crunch (55 weeks of booked labor in 28 calendar weeks) ahead of the summer peak, and built Drive automation and AI-assisted Wrike reporting to cut project setup and status-reporting time.
+- Manage AV, lighting, and acoustics projects for museums, churches, schools, and hospitality venues — usually a dozen at once — from sales handoff and design through installation, commissioning, and closeout.
+- Represent MediaMerge in owner–architect–contractor meetings and work through submittals, RFIs, and site-readiness checks, so the AV install lands in step with construction (not ahead of it).
+- Keep projects financially healthy through disciplined change control and careful review of subcontractor invoices and contractor claims, backed by clear timelines and photo documentation.
+- Lead post-project reviews and turn what we learn into better contract language and processes for the next bid.
+- Wrote eight company-wide playbooks (closeout, risk tracking, change orders, site readiness, commissioning, and more) and helped redesign how engineering, purchasing, and the warehouse hand work off to each other.
+- Built Google Drive automation and AI-assisted Wrike reporting that make project setup and status updates faster, and forecast install capacity so crunches show up on the calendar before they show up in the field.
 
 ### Grace Bible Church · College Station, TX
 
 **Executive Manager, Technical Operations** `Mar 2023 – May 2025`
 
 - Led the Anderson campus auditorium renovation: restored architectural house lighting, upgraded the loudspeaker system and acoustics, and replaced end-of-life projectors.
-- Built *Grace One Stop*, a wiki-style staff culture handbook that clarifies how a 100+ person, multi-site team works.
+- Built *Grace One Stop*, a wiki-style staff handbook that helps a 100+ person, multi-site team understand how they work together.
 
 **Executive Manager, Production** `May 2020 – Apr 2023`
 
-- Managed complex, interdisciplinary projects to substantial completion on time and under budget.
-- Directed AVL system upgrade planning and installation across all facilities.
-- Designed and installed an adaptable multifunction studio to speed up media production.
-- Built technical budget recommendations from maintenance and failure-analysis projections; prioritized IT and AVL projects by impact with minimal downtime.
-- Ran root-cause analysis on failed projects and operations and recommended process changes.
+- Brought complex, cross-department projects in on time and under budget.
+- Planned and directed audio, video, and lighting upgrades across every campus.
+- Designed and built a flexible, multi-use studio that made media production faster and simpler.
+- Built technical budgets from maintenance and failure data, and prioritized IT and AV projects by impact so ministry kept running through upgrades.
+- Dug into why projects and operations broke down, then recommended the process changes to fix them.
 - Recruited, trained, and managed production managers, fellows, and volunteers across campuses.
 
 **Manager, Visual Media** `Sep 2017 – May 2020`
 
-- Produced video and photography for weekly live events; directed AVL for special events and conferences.
-- Standardized one brand across photo, video, and design, and built resources so staff could apply it.
-- Co-authored multimedia communication strategies and best practices.
+- Produced video and photography for weekly services, and directed audio, video, and lighting for special events and conferences.
+- Brought photo, video, and design under one consistent brand, and built resources so staff could use it well.
+- Co-wrote the church's multimedia communication strategy and best practices.
 - Recruited, trained, and coordinated volunteer video and photo teams.
 
 **Specialist, Video Production** `May 2017 – Sep 2017`
 
-- Installed, maintained, and repaired video systems; researched and purchased AVL and IT equipment within budget.
-- Edited and published weekly sermon video and kept the digital media archive and licensing in order.
+- Installed, maintained, and repaired video systems, and researched and purchased AV and IT equipment within budget.
+- Edited and published weekly sermon video, and kept the media archive and licensing in order.
 
 ### Texas A&M College of Veterinary Medicine · College Station, TX
 
 **Graduate Research Assistant** `Jun 2016 – Aug 2017`
 
-- Supported cardiovascular research in rodent models: *ex vivo* tissue preparation, blood-pressure data collection, and compound formulation. Co-author on four FASEB abstracts.
-- Kept lab equipment calibrated, inventory current, and the lab compliant with safety standards.
+- Supported cardiovascular research in rodent models: *ex vivo* tissue preparation, blood-pressure data collection, and compound formulation. Co-authored four FASEB abstracts.
+- Kept equipment calibrated, inventory current, and the lab safe and compliant.
 
 ### J. McKenna Photography · College Station, TX
 
@@ -130,4 +132,4 @@ Technical project manager with eight years leading audio, video, lighting, facil
 
 ## References
 
-Available on request.
+Happy to share on request.
