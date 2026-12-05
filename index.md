@@ -23,9 +23,11 @@ updated: November 2026
 
 ## Summary
 
-I'm a technical project manager who builds two things at once: the plan, and the people who carry it out. Over eight years at a four-campus church, I grew from shooting the videos to running production and technology for the whole organization. Along the way I launched two campuses and kept worship live through COVID without missing a Sunday. Today I run AV integration projects at MediaMerge as an AVIXA Certified Technology Specialist.
+I'm a technical project manager who builds two things at once: the plan, and the people who carry it out. Over eight years at a four-campus church, I grew from shooting the videos to running production and technology for the whole organization. Along the way I launched two campuses and kept worship live through COVID without missing a Sunday. Today I manage AV integration projects at MediaMerge as an AVIXA Certified Technology Specialist.
 
-I came to this work by way of the research lab and the camera (MS, Biomedical Sciences), so I tend to treat problems like experiments and projects like stories: find the root cause, then help everyone see where we're headed. The teams I build often end up not needing me. That's the goal.
+I came to this work by way of the camera and the research lab (MS, Biomedical Sciences), so I tend to treat problems like experiments and projects like stories: find the root cause, then help everyone see where we're headed.
+
+My goal in most roles is to work myself out of a job. Worst case, I outgrow the role and move on to the next place I'm meant to grow into. Best case, the role and the team grow up around me. Either way, the team is stronger for it.
 
 ## Experience
 
@@ -33,7 +35,7 @@ I came to this work by way of the research lab and the camera (MS, Biomedical Sc
 
 **Project Manager** `May 2025 – present`
 
-- Manage AV, lighting, and acoustics projects for museums, churches, businesses, and hospitality venues (usually a dozen at once) from sales handoff through commissioning and closeout, coordinating with owners, architects, and contractors so the AV lands in step with construction.
+- Manage AV, lighting, and acoustics projects for museums, churches, businesses, and hospitality venues (usually a dozen at once) from sales handoff through commissioning and closeout, working with owners, architects, and contractors so the AV lands in step with construction (not ahead of it).
 - Protect margins through disciplined change control and careful review of subcontractor invoices and contractor claims, then turn post-project reviews into better contract language for the next bid.
 - Built much of the PM operating system in my first year: project templates, weekly client and internal status reports (which I launched), master scheduling, eight company-wide playbooks, and a redesigned engineering-to-warehouse handoff.
 - Automate the busywork with Google Drive tools and AI-assisted Wrike reporting, so crunches show up on the calendar before they show up in the field.
@@ -49,10 +51,10 @@ I came to this work by way of the research lab and the camera (MS, Biomedical Sc
 **Executive Manager, Production** `May 2020 – Apr 2023`
 
 - Took over production as COVID-19 lockdowns hit and moved weekly worship from pre-produced broadcasts to true livestreams without missing a Sunday, upskilling volunteers and upgrading systems along the way.
-- Restructured the department for multi-site support and hired four new staff, so each campus had a production lead running a 10–30-person volunteer crew every Sunday.
-- Launched AV for two campuses: new-build Creekside (install, tuning, training, and a full mock service before its first Sunday) and Midtown, a multicultural, bilingual campus, where I ran the AV side of 30+ owner–architect–contractor meetings and seeded a three-person interpreter team for live English–Spanish worship.
+- Restructured the department for multi-site support, developing four interns and volunteers into campus production leads and hiring them on staff. Each lead ran a 10–30-person volunteer crew every Sunday.
+- Launched AV for two campuses: new-build Creekside, with a full mock service before its first Sunday; and Midtown, a multicultural, bilingual campus, where I ran the AV side of 30+ owner–architect–contractor meetings and seeded a three-person interpreter team for live English–Spanish worship.
 - Led the team that built a multi-year AV capital plan for four venues (about 3,600 seats), ranking 19 upgrades by impact, and delivered campus upgrades on time and under budget.
-- Produced *Grace Together*, an all-campus service at a university auditorium. For the 2023 edition (about 4,000 expected) I handed tech lead to a teammate I'd mentored and served as executive producer.
+- Produced *Grace Together*, an all-campus service at a university auditorium, then handed tech lead for the 2023 edition (about 4,000 expected) to a teammate I'd mentored and stepped up to executive producer.
 
 **Manager, Visual Media** `Sep 2017 – May 2020`
 
