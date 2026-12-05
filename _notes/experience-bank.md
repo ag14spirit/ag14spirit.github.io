@@ -311,3 +311,17 @@ HLTH 415 skills: data collection, data analysis, data interpretation, needs asse
 | ACT  | 29E, 32M, 26R, 27S [29] |
 | MCAT | 10B, 10P, 11R [31]      |
 | GRE  | 162V, 153M, 4.0W        |
+
+## Cut from the public CV (Dec 2026 consolidation)
+
+Still true; trimmed to keep the CV short. Reuse for cover letters, interviews, or tailored versions.
+
+- MediaMerge: help hire and develop field installers with the site superintendent (job descriptions, individual development plans).
+- MediaMerge: Wrike templates, intake forms, client welcome letters, and automated closeout workflows built in the first two months.
+- Grace Tech Ops: self-hosted uptime monitoring; Google Drive permissions rebuilt around groups; account provisioning for all staff, fellows, partners.
+- Grace Production: flexible multi-use studio design/build; root-cause analysis of failed projects with process recommendations; Midtown commissioning and integrator coordination; Creekside mock service 2020-07-17.
+- Grace Visual Media: Southwood 10-year story (2018); college ministry "Home Team" training videos (2019); NAS footage archive organization and migration; mentoring Elliot (Fellow → production tech lead); co-wrote multimedia communication strategy; directed AVL for events and conferences.
+- Grace Video Production Specialist: installed/maintained/repaired video systems; AV/IT purchasing within budget; weekly sermon video publishing; media archive and licensing.
+- Research: kept equipment calibrated, inventory current, lab safe and compliant.
+- Photography: cut admin time 20% with automated lead tracking; improved margin via cost-reduction analysis; 3,000+ retouched images delivered.
+- Medical Assistant: trained new hires and interns; scheduling and records in AdvancedMD.

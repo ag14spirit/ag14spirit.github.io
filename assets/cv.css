@@ -139,9 +139,7 @@ li code { margin-left: .25rem; }
   .cv-links a { border: 0; padding: 0 .75rem 0 0; }
   .cv-links a[href^="http"]::after { content: " (" attr(href) ")"; font-weight: 400; color: var(--muted); }
   .cv-links a[href^="/"]::after { content: " (mcfam.cc" attr(href) ")"; font-weight: 400; color: var(--muted); }
-  .cv-more { border: 0; padding: 0; }
-  .cv-more summary { list-style: none; padding: 0; color: var(--accent); font-size: .8rem; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; margin-top: 1.25rem; }
-  .cv-more summary::-webkit-details-marker { display: none; }
+  .cv-more { display: none; } /* collapsed extras stay web-only */
   h2, h3 { break-after: avoid; }
   li, p { break-inside: avoid; }
 }
