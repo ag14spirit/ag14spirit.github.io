@@ -23,13 +23,5 @@
     {{ content }}
     <footer class="cv-footer">Last updated {{ page.updated }}</footer>
   </main>
-  <script>
-    // Expand collapsed sections when printing / saving as PDF, then restore.
-    const closed = [];
-    addEventListener("beforeprint", () => {
-      document.querySelectorAll("details:not([open])").forEach((d) => { closed.push(d); d.open = true; });
-    });
-    addEventListener("afterprint", () => { closed.splice(0).forEach((d) => (d.open = false)); });
-  </script>
 </body>
 </html>
