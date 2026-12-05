@@ -56,18 +56,22 @@ I came to this work by way of the camera and the research lab (MS, Biomedical Sc
 
 - Stepped in to lead production when COVID-19 lockdowns hit, and moved weekly worship from pre-produced broadcasts to true livestreams without missing a Sunday. We upskilled volunteers and upgraded infrastructure along the way, all while keeping the weekly service schedule intact.
 - Led a multi-site production team: a staff lead at each campus, each running a crew of 10–30 volunteers for adult, college, and youth services every Sunday.
-- Planned and directed audio, video, and lighting upgrades across every campus, bringing complex, cross-department projects in on time and under budget.
+- Restructured the department for multi-site support, from rewriting job descriptions through recruiting and developing staff and volunteers.
+- Launched AV for the new Creekside campus: oversaw install, tuning, and volunteer training, then ran a full mock service before its first Sunday.
+- Specified and managed the AV build-out for Midtown, a new multicultural, bilingual campus. That meant 30+ owner–architect–contractor meetings, commissioning, and a live English–Spanish interpretation setup for worship.
+- Produced *Grace Together*, a combined service for every campus at a university auditorium, in 2022. Then stepped back to executive producer for the 2023 edition (about 4,000 expected), mentoring a teammate as tech lead.
 - Led the team that built a multi-year AV capital plan for four worship venues (about 3,600 seats), ranking 19 proposed upgrades by impact and setting budgets from maintenance and failure data.
-- Designed and built a flexible, multi-use studio that made media production faster and simpler.
-- Produced cross-campus events and Sunday services as needed, from technical setup and staffing through recording for online.
-- Dug into why projects and operations broke down, then recommended the process changes to fix them.
+- Planned and directed audio, video, and lighting upgrades across every campus, including a flexible, multi-use studio, and brought complex, cross-department projects in on time and under budget.
 
 **Manager, Visual Media** `Sep 2017 – May 2020`
 
-- Produced video and photography for weekly services, and directed audio, video, and lighting for special events and conferences.
-- Brought photo, video, and design under one consistent brand, and built resources so staff could use it well.
-- Co-wrote the church's multimedia communication strategy and best practices.
-- Recruited, trained, and coordinated volunteer video and photo teams.
+- Produced *Stories of Grace*, a testimony video series (10+ stories from 2017 to 2020). One 2019 story moved a viewer to help launch a faith-based film studio.
+- Built *Grace Storytellers*, a photo and video volunteer team, through recruiting, a training series, and regular skills workshops. One ministry's crew grew to tell its own stories without staff help.
+- Created the video for the *Every Knee* capital campaign on a lean budget: storyboards, animation, a week of recording shoots, testimony interviews, and campaign updates.
+- Made anniversary and training videos, including Southwood's 10-year story and training videos for the college ministry.
+- Shot and edited video and photography for weekly services, and directed audio, video, and lighting for special events and conferences.
+- Brought photo, video, and design under one consistent brand, co-wrote the church's multimedia communication strategy, and built resources so staff could use them well.
+- Mentored a Fellow who grew into a production tech lead, and organized and migrated years of footage onto networked archive storage.
 
 **Specialist, Video Production** `May 2017 – Sep 2017`
 
