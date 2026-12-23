@@ -19,7 +19,7 @@ mcfam.cc is Joshua McKenna's personal CV and digital business card. It works whe
 
 ## Positioning
 
-A technical project manager who came up through photography and video: he builds the plan, and the people who carry it out.
+A technical project manager who came up through photography and video: he frames the plan, then builds the team to carry it out.
 
 ## Operating Context
 
@@ -36,7 +36,7 @@ A technical project manager who came up through photography and video: he builds
 
 ## Brand Commitments
 
-- Lead line: "I build the plan, and the people who carry it out."
+- Lead line: "I frame the plan, then build the team to carry it out."
 - Voice: first person, plain, warm, and direct.
 - "Sinner, saved by grace" and "#peoplelovestories" stay on the card.
 - Josh's own photography carries the visual identity.

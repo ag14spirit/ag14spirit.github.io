@@ -1,7 +1,7 @@
 ---
 layout: cv
 title: Joshua McKenna
-description: Technical project manager and AVIXA CTS who builds the plan and the people who carry it out.
+description: Joshua McKenna, technical project manager and AVIXA CTS. I frame the plan, then build the team to carry it out.
 updated: December 2026
 ---
 
@@ -23,11 +23,11 @@ updated: December 2026
 
 ## Summary
 
-I'm a technical project manager who builds two things at once: the plan, and the people who carry it out. Over eight years at a four-campus church, I grew from shooting the videos to running production and technology for the whole organization. Along the way I launched two campuses and kept worship live through COVID without missing a Sunday. Today I manage AV integration projects at MediaMerge as an AVIXA Certified Technology Specialist.
+I'm a technical project manager. I frame the plan, then build the team to carry it out. Over eight years at a four-campus church, I grew from shooting the videos to running production and technology for the whole organization. Along the way I launched AV for two campuses and kept worship live through COVID without missing a Sunday. Today I manage AV integration projects at MediaMerge as an AVIXA Certified Technology Specialist.
 
-I came to this work by way of the camera and the research lab (MS, Biomedical Sciences), so I tend to treat problems like experiments and projects like stories: find the root cause, then help everyone see where we're headed.
+I came to this work by way of the camera and the research lab (MS, Biomedical Sciences). The lab taught me to stay curious, and the camera taught me to see a project as a story. So I start with the goal, then help everyone see where we're headed.
 
-My goal in most roles is to work myself out of a job. Worst case, I outgrow the role and move on to the next place I'm meant to grow into. Best case, the role and the team grow up around me. Either way, the team is stronger for it.
+I like to work myself out of a job. I develop people until they can own what I've been doing, then I take on whatever the team needs next. Everybody gets room to grow that way.
 
 ## Experience
 
@@ -117,7 +117,7 @@ My goal in most roles is to work myself out of a job. Worst case, I outgrow the 
 
 ## Skills
 
-- **Project & operations:** project planning and budgeting, vendor and procurement management, change management, root-cause analysis, team training and coaching
+- **Project & operations:** project planning and budgeting, vendor and procurement management, change management, stakeholder alignment, team training and coaching
 - **AV & production:** audio, video, and lighting systems; live production; studio design; video and photo production
 - **Tools:** Wrike, Procore, Odoo, PandaDoc, Microsoft 365, Google Workspace, Notion, Planning Center, ProPresenter, Adobe Creative Cloud, Proxmox VE, HTML/CSS
 - **Languages:** English (native), Spanish (limited working proficiency)
