@@ -2,7 +2,7 @@
 layout: cv
 title: Joshua McKenna
 description: Technical project manager and AVIXA CTS who builds the plan and the people who carry it out.
-updated: November 2026
+updated: December 2026
 ---
 
 <header class="cv-header" markdown="1">
@@ -15,7 +15,7 @@ updated: November 2026
   <a href="mailto:josh@mckennafam.com?subject=Let's%20connect">josh@mckennafam.com</a>
   <a href="https://www.linkedin.com/in/joshuammckenna/">LinkedIn</a>
   <a href="/vcard/joshuamckenna/">Contact card</a>
-  <a href="https://calendar.notion.so/meet/joshmckenna/1h-meet">Book time</a>
+  <a href="https://calendar.notion.so/meet/joshmckenna/personal">Book time</a>
   <button type="button" class="print-btn" onclick="window.print()">Save as PDF</button>
 </nav>
 
@@ -74,7 +74,7 @@ My goal in most roles is to work myself out of a job. Worst case, I outgrow the 
 
 **Owner** `Jan 2016 – 2022`
 
-- Grew earnings 500% year over year for three years and new leads 200% without raising the ad budget, with consistent 5-star client ratings.
+- Grew earnings 500% over three years and new leads 200% without raising the ad budget, with consistent 5-star client ratings.
 
 ### Specialty Healthcare & Wellness · Bellaire, TX
 
