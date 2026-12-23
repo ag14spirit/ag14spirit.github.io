@@ -58,7 +58,8 @@ I like to work myself out of a job. I develop people until they can own what I'v
 
 **Manager, Visual Media** `Sep 2017 – May 2020`
 
-- Produced *Stories of Grace*, a testimony video series (10+ stories). One 2019 story moved a viewer to help launch a faith-based film studio.
+- Produced *Stories of Grace*, a testimony video series (10+ stories).
+- As producer of *Austin's story* (2019), mentored two interns, one to direct and one as technical director of photography. The film moved a viewer to help launch a faith-based film studio.
 - Built *Grace Storytellers*, a photo and video volunteer team, through recruiting, a training series, and regular skills workshops. One ministry's crew grew to tell its own stories without staff help.
 - Made video for a major capital campaign (*Every Knee*), anniversaries, training, and weekly services, and brought photo, video, and design under one consistent brand.
 
