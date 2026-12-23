@@ -15,7 +15,7 @@ updated: December 2026
   <a href="mailto:josh@mckennafam.com?subject=Let's%20connect">josh@mckennafam.com</a>
   <a href="https://www.linkedin.com/in/joshuammckenna/">LinkedIn</a>
   <a href="/vcard/joshuamckenna/">Contact card</a>
-  <a href="https://calendar.notion.so/meet/joshmckenna/1h-meet">Book time</a>
+  <a href="https://calendar.notion.so/meet/joshmckenna/personal">Book time</a>
   <button type="button" class="print-btn" onclick="window.print()">Save as PDF</button>
 </nav>
 
