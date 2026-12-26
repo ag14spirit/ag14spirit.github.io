@@ -19,15 +19,16 @@
 
   <link rel="icon" href="./photo.jpeg">
   <link rel="apple-touch-icon" href="./photo.jpeg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap">
+  <link rel="preload" href="./fonts/lato-900.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./card.css">
 </head>
 <body>
   <main class="card">
     <header class="hero">
-      <img class="cover" src="./cover.jpeg" alt="" width="960" height="639">
+      <picture>
+        <source srcset="./cover-wide.avif" type="image/avif">
+        <img class="cover" src="./cover-wide.jpg" alt="" width="960" height="420" fetchpriority="high" onload="this.classList.add('in')">
+      </picture>
       <div class="hero-actions">
         <button type="button" class="icon-btn" id="share" aria-label="Share this card">
           <svg viewBox="0 0 24 24" aria-hidden="true" class="stroke"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
@@ -36,7 +37,7 @@
           <svg viewBox="0 0 24 24" aria-hidden="true" class="stroke"><path d="M4 4h5v5H4zM15 4h5v5h-5zM4 15h5v5H4zM15 15h2v2h-2zM20 15v5h-5M12 4v8H4M12 16v4"/></svg>
         </button>
       </div>
-      <img class="avatar" src="./photo.jpeg" alt="Joshua McKenna" width="320" height="320" fetchpriority="high">
+      <img class="avatar" src="./photo.jpeg" alt="Joshua McKenna" width="320" height="320">
     </header>
 
     <section class="intro">
@@ -98,7 +99,7 @@
       <h2 id="work-h">Selected work</h2>
 
       <article class="work">
-        <img src="./media/54133667994_04f524ff29_o.jpeg" alt="Renovated auditorium at Grace Bible Church's Anderson campus" width="960" height="640" loading="lazy">
+        <img src="./media/auditorium.webp" alt="Renovated auditorium at Grace Bible Church's Anderson campus" width="960" height="640" loading="lazy">
         <div>
           <p class="kicker">Grace Bible Church · Owner-side lead</p>
           <h3>Anderson campus renovation</h3>
@@ -108,7 +109,7 @@
       </article>
 
       <article class="work">
-        <img src="./media/frame_generic_light.png" alt="Screenshot of the Grace One Stop staff wiki" width="960" height="635" loading="lazy">
+        <img src="./media/grace-one-stop.webp" alt="Screenshot of the Grace One Stop staff wiki" width="960" height="635" loading="lazy">
         <div>
           <p class="kicker">Grace Bible Church · Systems that outlast me</p>
           <h3>Grace One Stop</h3>
@@ -118,7 +119,7 @@
       </article>
 
       <article class="work">
-        <img src="./media/the_century_tree.jpeg" alt="The Century Tree at Texas A&amp;M University" width="960" height="767" loading="lazy">
+        <img src="./media/century-tree.webp" alt="The Century Tree at Texas A&amp;M University" width="720" height="575" loading="lazy">
         <div>
           <p class="kicker">Where it started · J. McKenna Photography</p>
           <h3>The Century Tree</h3>
@@ -128,9 +129,10 @@
       </article>
 
       <article class="work">
-        <div class="embed">
-          <iframe src="https://www.youtube-nocookie.com/embed/xm2sn9W1GN8" title="Austin's story, from Stories of Grace" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-        </div>
+        <a class="embed" id="video" href="https://www.youtube.com/watch?v=xm2sn9W1GN8" aria-label="Play video: Austin's story">
+          <img src="./media/austin-poster.webp" alt="" width="480" height="270" loading="lazy">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M8 5v14l11-7z"/></svg>
+        </a>
         <div>
           <p class="kicker">Grace Bible Church · Stories of Grace</p>
           <h3>Austin's story</h3>
@@ -146,8 +148,13 @@
 
   <dialog id="share-dialog" closedby="any" aria-labelledby="share-h">
     <h1 id="share-h">Share my card</h1>
-    <div id="qr" class="qr" role="img" aria-label="QR code linking to this card"></div>
-    <p>Scan to open on another device, or copy the link.</p>
+    <fieldset class="qr-switch">
+      <legend class="visually-hidden">QR code type</legend>
+      <label><input type="radio" name="qr" value="link" checked> Link</label>
+      <label><input type="radio" name="qr" value="contact"> Contact</label>
+    </fieldset>
+    <img id="qr" class="qr" src="./qr-link.svg" alt="QR code linking to this card" width="208" height="208" loading="lazy">
+    <p id="qr-note">Opens my card. The scanning phone needs a connection.</p>
     <div class="dialog-actions">
       <button type="button" id="copy-url" class="cta">Copy link</button>
       <form method="dialog"><button class="ghost" autofocus>Close</button></form>
@@ -155,7 +162,6 @@
     <p id="copy-status" class="status" role="status"></p>
   </dialog>
 
-  <script src="./qrcode.min.js" defer></script>
   <script src="./card.js" defer></script>
 </body>
 </html>

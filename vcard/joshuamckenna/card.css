@@ -1,4 +1,11 @@
 /* Digital business card — hand-written, no build step. */
+@font-face {
+  font-family: "Lato Black";
+  src: url("./fonts/lato-900.woff2") format("woff2");
+  font-weight: 900;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light dark;
 
@@ -54,7 +61,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font: 1rem/1.5 "Lato", system-ui, sans-serif;
+  font: 1rem/1.5 system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -106,8 +113,12 @@ svg.fill { fill: currentColor; }
 }
 .icon-btn:hover { background: rgb(0 0 0 / .65); }
 
+/* The dark frame shows until the photo arrives, then it fades in. */
+.hero picture { display: block; background: #0f1417; }
+
 /* Intro */
 .intro { padding: 4.25rem 1.5rem 1.25rem; }
+h1, h3 { font-family: "Lato Black", system-ui, sans-serif; }
 h1 { margin: 0; font-size: 1.75rem; font-weight: 900; line-height: 1.15; letter-spacing: -.01em; }
 .role { margin: .25rem 0 0; font-size: 1.125rem; font-weight: 700; }
 .role a { text-decoration: none; }
@@ -142,7 +153,7 @@ h1 { margin: 0; font-size: 1.75rem; font-weight: 900; line-height: 1.15; letter-
 /* Quick actions */
 .quick {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(min(3.75rem, 100%), 1fr));
   gap: .5rem;
   padding: 0 1.5rem 1.5rem;
 }
@@ -198,8 +209,20 @@ h3 { margin: .15rem 0 .4rem; font-size: 1.15rem; font-weight: 900; }
 .work p:not(.kicker) { margin: 0 0 .6rem; font-size: .95rem; }
 .work a { font-weight: 700; }
 
-.embed { aspect-ratio: 16 / 9; background: #000; }
+.embed { position: relative; display: block; aspect-ratio: 16 / 9; background: #000; }
+.embed img { width: 100%; height: 100%; }
 .embed iframe { width: 100%; height: 100%; border: 0; }
+.embed svg {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 3.5rem;
+  height: 3.5rem;
+  padding: .9rem;
+  border-radius: 50%;
+  background: rgb(0 0 0 / .65);
+  color: #fff;
+}
 
 footer { padding: 1rem 1.5rem 2rem; text-align: center; font-size: .85rem; }
 footer a { color: var(--muted); }
@@ -218,15 +241,21 @@ dialog:modal { overscroll-behavior: contain; }
 dialog::backdrop { background: rgb(0 0 0 / .55); overflow: hidden; overscroll-behavior: contain; }
 dialog h1 { font-size: 1.25rem; }
 dialog p { margin: .75rem 0 0; color: var(--muted); font-size: .95rem; }
-.qr {
-  margin: 1rem auto 0;
-  width: 13rem;
-  padding: .75rem;
-  border-radius: .75rem;
-  background: #fff;   /* QR codes need a light quiet zone in any theme */
-  color: #000;
+/* QR files carry their own white quiet zone, so they scan in either theme. */
+.qr { width: min(13rem, 100%); height: auto; margin: .75rem auto 0; border-radius: .75rem; }
+.qr-switch { display: flex; flex-wrap: wrap; min-width: 0; justify-content: center; gap: .5rem; margin: 1rem 0 0; padding: 0; border: 0; }
+.qr-switch label {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  padding: .5rem .9rem;
+  border: 1px solid var(--line);
+  border-radius: 2rem;
+  font-weight: 700;
+  cursor: pointer;
 }
-.qr svg { width: 100%; height: auto; display: block; }
+.qr-switch label:has(:checked) { border-color: var(--accent); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .dialog-actions { display: grid; gap: .5rem; margin-top: 1rem; }
 .dialog-actions .cta { margin: 0; }
 .dialog-actions form { margin: 0; }
@@ -242,6 +271,20 @@ dialog p { margin: .75rem 0 0; color: var(--muted); font-size: .95rem; }
   cursor: pointer;
 }
 .status { min-height: 1.5em; }
+
+/* Motion: all subtle, and off under Reduce Motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .cover.in { animation: fade .45s ease-out; }
+  @keyframes fade { from { opacity: 0; } }
+
+  :is(.cta, .ghost, .quick a, .links a, .icon-btn) { transition: scale .15s ease-out; }
+  :is(.cta, .ghost, .quick a, .links a, .icon-btn):active { scale: .96; }
+
+  dialog[open] { transition: opacity .25s, translate .25s; }
+  @starting-style {
+    dialog[open] { opacity: 0; translate: 0 12px; }
+  }
+}
 
 @media print {
   .hero-actions, .embed, dialog { display: none; }
