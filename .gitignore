@@ -18,10 +18,3 @@ _site/
 Gemfile.lock
 
 .DS_Store
-
-# Wallet signing material: never commit
-*.key
-*.pem
-*.p12
-*.cer
-*.csr
