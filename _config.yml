@@ -4,3 +4,4 @@ exclude:
   - PRODUCT.md
   - LICENSE
   - .vscode
+  - wallet
