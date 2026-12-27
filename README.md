@@ -22,7 +22,8 @@ while doing it. Read [PRODUCT.md](PRODUCT.md) before changing how it looks or be
 1. Edit `vcard/joshuamckenna/joshuamckenna.vcf`.
 2. Edit `vcard/joshuamckenna/index.html`: the visible text and the `tel:`, `sms:` and `mailto:` links.
 3. Redraw the QR codes: `pip install segno`, then `python3 tools/make_qr.py`.
-4. Remake any lock screen wallpaper that shows the old details. These are images kept outside this repo.
+4. Remake the lock screen wallpapers: `node tools/make_wallpaper.js` (setup notes are at the top
+   of the script), then save the new images from `tools/out/` to your phone.
 
 ## Local preview
 

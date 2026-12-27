@@ -18,3 +18,7 @@ _site/
 Gemfile.lock
 
 .DS_Store
+
+# Tool output and local installs
+tools/out/
+node_modules/
