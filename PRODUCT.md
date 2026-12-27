@@ -29,7 +29,7 @@ A technical project manager who came up through photography and video: he frames
 ## Capabilities and Constraints
 
 - `/` is the CV. `/vcard/joshuamckenna/` is the card. Both URLs are already in circulation and must keep working.
-- The card offers a contact file, call, text, email, booking, sharing, and a QR code.
+- The card offers a contact file, call, text, email, booking, sharing, and two QR codes: one links to the card, one holds the contact and works with no data.
 - Hand-written HTML, CSS, and JavaScript, with no build step beyond GitHub Pages.
 - Light and dark modes on both pages.
 - Everything in this repository is public. Nothing private belongs here.
@@ -54,7 +54,9 @@ A technical project manager who came up through photography and video: he frames
 1. The contact comes first on the card; the record comes first on the CV.
 2. Show the work instead of describing the personality.
 3. Every claim must hold up in an interview.
-4. Fast on a phone with a weak signal.
+4. Fast on a phone with a weak signal. New media has to earn its load time.
+5. Fail gracefully. The contact can still be shared with no data, and the card opens offline after one visit.
+6. Less is more. Motion is subtle, confirms an action or eases a transition, and turns off under Reduce Motion. Tried and declined: twinkling stars, a "house lights" opening, zoom and scroll effects.
 
 ## Accessibility & Inclusion
 

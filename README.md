@@ -2,6 +2,9 @@
 
 Personal CV and digital business card, served by GitHub Pages.
 
+The card should hand over a contact quickly on any connection, and stay quiet
+while doing it. Read [PRODUCT.md](PRODUCT.md) before changing how it looks or behaves.
+
 | Path | What | Edit |
 |---|---|---|
 | `/` | CV / résumé | `index.md` (content), `_layouts/cv.html`, `assets/cv.css` |
@@ -16,8 +19,10 @@ Personal CV and digital business card, served by GitHub Pages.
 
 ## Changing contact details
 
-The phone, email and title also live inside `vcard/joshuamckenna/qr-contact.svg`
-and the `.vcf`. Update all of them together; the QR code has to be regenerated.
+1. Edit `vcard/joshuamckenna/joshuamckenna.vcf`.
+2. Edit `vcard/joshuamckenna/index.html`: the visible text and the `tel:`, `sms:` and `mailto:` links.
+3. Redraw the QR codes: `pip install segno`, then `python3 tools/make_qr.py`.
+4. Remake any lock screen wallpaper that shows the old details. These are images kept outside this repo.
 
 ## Local preview
 
