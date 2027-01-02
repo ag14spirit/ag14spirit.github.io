@@ -84,6 +84,20 @@ svg.fill { fill: currentColor; }
   .card { min-height: 0; border-radius: 1.25rem; overflow: hidden; box-shadow: 0 10px 40px rgb(0 0 0 / .12); }
 }
 
+/* Topographic texture around the card. It sits inside the wide-screen query
+   because narrower screens are all card and never see it. */
+@media (min-width: 34rem) {
+  body { background: #c2c2c2 url("./topo.svg"); }
+
+  /* Same drawing, dimmed with a dark veil. */
+  @media (prefers-color-scheme: dark) {
+    body {
+      background-color: var(--bg);
+      background-image: linear-gradient(rgb(15 20 23 / .7) 0 0), url("./topo.svg");
+    }
+  }
+}
+
 /* Hero */
 .hero { position: relative; }
 .cover { width: 100%; aspect-ratio: 16 / 7; object-fit: cover; }
