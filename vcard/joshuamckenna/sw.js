@@ -6,6 +6,7 @@ const CACHE = "card-v1";
 const FILES = [
   "./", "./card.css", "./card.js", "./photo.jpeg", "./cover-wide.avif",
   "./fonts/lato-900.woff2", "./qr-link.svg", "./qr-contact.svg", "./joshuamckenna.vcf",
+  "./topo.svg",
 ];
 const WAIT_MS = 2500;
 
